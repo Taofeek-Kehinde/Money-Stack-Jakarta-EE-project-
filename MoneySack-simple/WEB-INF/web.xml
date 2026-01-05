@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee"> 
+    <display-name>MoneySack</display-name> 
+    <welcome-file-list> 
+        <welcome-file>index.html</welcome-file> 
+    </welcome-file-list> 
+</web-app> 
